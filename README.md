@@ -1,7 +1,7 @@
 **📊 HR Analytics Dashboard | Power BI**
 
 **🚀 Project Summary**
-
+ 
 The HR Analytics Dashboard is an interactive Business Intelligence solution built using Power BI to analyze employee attrition, workforce demographics, and organizational performance metrics. The dashboard enables HR professionals and business leaders to identify workforce trends, improve retention strategies, and make data-driven decisions.
 
 **🎯 Business Problem**
